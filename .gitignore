@@ -164,17 +164,19 @@ tmp/
 # 日志文件
 *.log
 
-# 测试文件
-test_*.py
-*_test.py
+# 测试文件（保留核心测试文件）
+# test_*.py
+# *_test.py
 
-# 文档和报告
-*.md
-*.txt
-*.json
-*.srt
-*.bat
-*.sh
+# 文档和报告（保留核心文档）
+# *.md
+# *.bat
+# *.sh
+
+# 测试结果文件
+*_result.json
+*_result.srt
+*_result.txt
 
 # 配置文件备份
 *.yml.bak
