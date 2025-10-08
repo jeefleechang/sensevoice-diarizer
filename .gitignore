@@ -160,18 +160,7 @@ models/
 *.temp
 temp/
 tmp/
-
-# 日志文件
-*.log
-
-# 测试文件（保留核心测试文件）
-# test_*.py
-# *_test.py
-
-# 文档和报告（保留核心文档）
-# *.md
-# *.bat
-# *.sh
+temp_sensevoice/
 
 # 测试结果文件
 *_result.json
