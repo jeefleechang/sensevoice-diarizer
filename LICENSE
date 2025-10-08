@@ -1,0 +1,70 @@
+# 项目许可证
+
+MIT License
+
+Copyright (c) 2025 SenseVoice Speaker Diarization System
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## 第三方组件许可证
+
+本项目使用了以下开源组件：
+
+### SenseVoice
+- 许可证: 其他许可证 (other)
+- 链接: https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE
+- 说明: 请查看具体许可证条款
+
+### FunASR
+- 许可证: Apache License 2.0
+- 链接: https://github.com/modelscope/FunASR
+- 说明: 允许商业使用
+
+### PyTorch
+- 许可证: BSD License
+- 链接: https://pytorch.org/
+- 说明: 允许商业使用
+
+### Librosa
+- 许可证: ISC License
+- 链接: https://librosa.org/
+- 说明: 允许商业使用
+
+### Flask
+- 许可证: BSD License
+- 链接: https://flask.palletsprojects.com/
+- 说明: 允许商业使用
+
+### PyAnnote.audio
+- 许可证: MIT License
+- 链接: https://github.com/pyannote/pyannote-audio
+- 说明: 允许商业使用
+
+## 重要声明
+
+1. **模型许可证**: SenseVoice模型使用特殊许可证，商业使用前请仔细阅读相关条款
+2. **数据隐私**: 使用本系统时请遵守相关数据保护法规
+3. **合规使用**: 请确保在目标市场符合所有相关法律法规
+4. **免责声明**: 本软件仅供学习和研究使用，作者不承担任何法律责任
+
+## 联系信息
+
+如有许可证相关问题，请联系：
+- 项目维护者: [GitHub Issues](https://github.com/your-username/sensevoice-speaker-diarization/issues)
+- 法律咨询: 建议咨询专业法律人士

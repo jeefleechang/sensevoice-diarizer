@@ -1,0 +1,126 @@
+# Docker构建忽略文件
+
+# Git相关
+.git
+.gitignore
+.gitattributes
+
+# 文档
+README.md
+*.md
+docs/
+
+# Docker相关
+Dockerfile
+docker-compose.yml
+.dockerignore
+docker-deploy.sh
+
+# 开发工具
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试文件
+test_*
+*_test.py
+tests/
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+
+# 输出文件
+web_outputs/
+transcription_results/
+api_outputs/
+*_result.*
+
+# 上传文件
+web_uploads/
+uploads/
+
+# 备份文件
+*.bak
+*.backup
+*.old
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 环境文件
+.env
+.env.local
+.env.production
+
+# 配置文件（保留config.yaml）
+config_local.yaml
+config_production.yaml
+config_example.yaml
+config_no_speaker.yaml
+config_tool.py
+config_manager.py
+
+# 示例和演示文件
+demo_*
+example_*
+sample_*
+
+# 脚本文件
+*.sh
+*.bat
+*.ps1
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 音频文件
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aac
+*.ogg
+
+# 图片文件
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# 模型文件（太大，不包含）
+models/sensevoice/large/
+models/vad/
+models/diarization/
+
+# 临时目录
+temp_sensevoice/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST

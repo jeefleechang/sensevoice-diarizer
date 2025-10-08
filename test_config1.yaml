@@ -1,0 +1,308 @@
+api:
+  debug: false
+  host: 0.0.0.0
+  max_file_size: 104857600
+  port: 5000
+emotion_recognition:
+  default_emotion: 中性
+  emotions:
+    中性: []
+    友好:
+    - 您好
+    - 感谢
+    - 祝您
+    - 打扰
+    - 先生
+    - 女士
+    同意:
+    - 嗯
+    - 好
+    - 行
+    - 明白
+    - 清楚
+    - 可以
+    确认:
+    - 是的
+    - 对
+    - 没错
+    - 正确
+    礼貌:
+    - 再见
+    - 拜
+    - 好了
+    - 谢谢
+    解释:
+    - 是这样的
+    - 给您
+    - 我们
+    - 这边
+    - 以后
+    询问:
+    - 多少钱
+    - 月租
+    - 问题
+    - 请问
+    - 对不对
+  enabled: true
+  method: rule_based
+model:
+  device: cpu
+  disable_update: true
+  path: models/sensevoice/large
+  trust_remote_code: true
+output:
+  default_dir: transcription_results
+  formats:
+  - json
+  - txt
+  - srt
+  include_emotion: true
+  include_speaker: true
+  include_timestamps: true
+  include_volume: true
+  json_indent: 2
+  srt_include_tags: true
+  txt_separator: '----------------------------------------'
+segmentation:
+  break_points:
+  - 。
+  - ？
+  - ！
+  - '?'
+  - '!'
+  - 嗯
+  - 好
+  - 行
+  - 明白
+  - 清楚
+  - 先生
+  - 女士
+  - 您好
+  - 感谢您
+  - 拜
+  - 再见
+  - 好了
+  clean_patterns:
+  - <\|[^|]*\|>
+  - \s+
+  enable_text_cleaning: true
+  enabled: true
+  fine_grained_breaks:
+  - ，
+  - ','
+  - 、
+  - ；
+  - ;
+  - 嗯
+  - 啊
+  - 哦
+  - 好
+  - 行
+  - 明白
+  - 先生
+  - 女士
+  - 您好
+  - 感谢
+  - 拜
+  - 再见
+  max_segments: 50
+  min_fine_segment_length: 3
+  min_segment_length: 5
+speaker_diarization:
+  confidence_threshold: 0.6
+  customer_keywords:
+  - 多少钱
+  - 月租
+  - 好
+  - 嗯
+  - 行
+  - 没有
+  - 我
+  - 我的
+  - 不办
+  - 不他
+  - 嗯嗯
+  - 清楚
+  - 问题
+  - 女士
+  - 通话
+  - 手机号码
+  - 机主
+  - 本人
+  - 业务
+  - 拨打
+  - 服务电话
+  - 生活愉快
+  - 再见
+  - 对不对
+  - 对对
+  - 拜
+  - 明白
+  - 说实话
+  - 好的
+  - 嗯
+  - 行
+  - 明白
+  - 清楚
+  - 问题
+  - 没有
+  - 我
+  - 我的
+  - 不办
+  - 不他
+  - 嗯嗯
+  - 女士
+  - 通话
+  - 手机号码
+  - 机主
+  - 本人
+  - 业务
+  - 拨打
+  - 服务电话
+  - 生活愉快
+  - 再见
+  - 对不对
+  - 对对
+  - 拜
+  - 明白
+  - 说实话
+  - 好了
+  customer_service_keywords:
+  - 您好
+  - 联通客服
+  - 工号
+  - 感谢您
+  - 优惠
+  - 会员
+  - 套餐
+  - 办理
+  - 请问
+  - 先生
+  - 女士
+  - 这边
+  - 我们
+  - 为您
+  - 祝您
+  - 打扰
+  - 来电
+  - 支持
+  - 下月
+  - 正常
+  - 腾讯
+  - 爱奇艺
+  - 优质用户
+  - 视频彩铃
+  - 秒杀
+  - 短信
+  - 领取
+  - 使用
+  - 会员
+  - 链接
+  - 当月
+  - 过期
+  - 失效
+  - 专属
+  - 下个月
+  - 月租
+  - 优惠
+  - 处理
+  - 放心
+  - 联系
+  - 中国联通
+  - 联通
+  - 客服
+  - 来电
+  - 给您
+  - 先生
+  - 女士
+  - 给您来电
+  - 感谢您的支持
+  - 下个月开始
+  - 保持正常用
+  - 每个月都可以领取
+  - 任选两款
+  - 优质用户
+  - 收到短信
+  - 别忘记
+  - 学会员来用
+  - 挺明白
+  - 说实话
+  - 给您看
+  - 正常用的
+  - 40多种
+  - 热门会员
+  - 月26元
+  - 任选两款来用
+  - 收到短信
+  - 自己联系
+  - 根据短信链接
+  - 当月领
+  - 未领回失效
+  - 领取的权益
+  - 页面显示为准
+  - 每个月
+  - 视频彩铃
+  - 会员
+  - 下个月就能用
+  - 优质用户
+  - 月租26元
+  - 享受优惠
+  - 记得关注短信
+  - 及时的来领取使用
+  - 尾号0526
+  - 号码是您在用的
+  - 现在打电话
+  - 号码是您在使用的
+  - 对不对
+  - 有不懂的问题
+  - 拨打96909
+  - 联系我们
+  - 再见
+  enabled: true
+  fallback_speaker: UNKNOWN
+  method: keyword_matching
+  unknown_fallback: true
+transcription:
+  batch_size_s: 60
+  emotion_recognition: true
+  language: auto
+  merge_length_s: 15
+  merge_vad: true
+  speaker_diarization: true
+  timestamp_postprocess: true
+  use_itn: true
+vad:
+  max_single_segment_time: 30000
+  model: fsmn-vad
+volume_analysis:
+  detailed_stats:
+  - avg_volume_db
+  - max_volume_db
+  - min_volume_db
+  - volume_std
+  enabled: true
+  include_detailed_stats: true
+  reference_db: -60
+  volume_descriptions:
+    中等: 中等
+    很大: 很大
+    很小: 很小
+    无音频: 无音频
+    较大: 较大
+    较小: 较小
+  volume_levels:
+    中等:
+      max: 60
+      min: 40
+    很大:
+      max: 100
+      min: 80
+    很小:
+      max: 20
+      min: 0
+    较大:
+      max: 80
+      min: 60
+    较小:
+      max: 40
+      min: 20
